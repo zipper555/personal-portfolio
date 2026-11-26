@@ -270,6 +270,7 @@ html:not(.js) .nav__menu a { border: 0; padding: 0.5rem 0; font-size: 1rem; }
   width: 100%;
   aspect-ratio: 6 / 7;
   object-fit: cover;
+  object-position: 46% 25%; /* keeps the face centred when the photo is cropped */
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
